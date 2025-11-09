@@ -41,8 +41,21 @@ Proficient in hardware/software integration and signal processing for biomedical
 ---
 
 ### 🎓 Education
-**B.Tech in Electronics and Communication Engineering**  
-Kerala Technological University  
+** Elevate - Embedded System Software Engineering Certificates, NSDC
+
+07/2025 -Present
+
+Diploma in Engineering in Electronics Engineering
+
+Government Polytechnic College, Muttom, THODUPUZHA  	  CGPA: 8.02   08/2017 - 03/2020
+
+Commerce With Computer Applications
+
+GHSS Yeroor  							  GPA: 89%  01/2015- 01/2017
+
+SSLC
+
+Board of Public Examination Kerala Government  		GPA: 90%    01/2014 - 01/2015
 
 ---
 
